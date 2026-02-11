@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Daily Direction</string>
+    <string name="home_welcome">Welcome to Daily Direction</string>
+    <string name="home_subtitle">Start creating tasks!</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_open_drawer">Open navigation drawer</string>
+    <string name="nav_close_drawer">Close navigation drawer</string>
 </resources>
