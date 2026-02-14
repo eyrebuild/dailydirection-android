@@ -23,7 +23,7 @@ class MainActivity : AppCompatActivity() {
         binding.navView.setNavigationItemSelectedListener { menuItem ->
             when (menuItem.itemId) {
                 R.id.nav_home, R.id.nav_settings -> {
-                    binding.drawerLayout.closeDrawers(GravityCompat.START)
+                    binding.drawerLayout.closeDrawers()
                     true
                 }
                 else -> false
@@ -38,13 +38,12 @@ class MainActivity : AppCompatActivity() {
                     isEnabled = false
                     onBackPressedDispatcher.onBackPressed()
                 }
-                })
             }
         })
 
     }
 
-    private fun getDrawerToggle() {
+    private fun getDrawerToggle(): ActionBarDrawerToggle {
         return ActionBarDrawerToggle(this, binding.drawerLayout, R.string.nav_open_drawer, R.string.nav_close_drawer)
     }
 }
